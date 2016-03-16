@@ -1,24 +1,34 @@
 ## Back End
-* Game Logic* 
-* * Rules Management
-* * Betting Management
-* * * Play money wallet per user
-* * Stat tracking
-* * Play Logging
-* * * All logging in elastic search
-* * Random generation using random.org or similar 
-* * Player Controls
-* * Bots from https://github.com/mdp/JsPoker/tree/master/players
+* Server Controls
+ * Open Stream
+   * Connect User
+    * Disconnect User
+    * Reconnect User
+    * Send Game History Data
+ * Receive Player Instructions
+   * Check Player Instructions against Game Logic
+     * Broadcast Player Instructions
+* Game Logic
+ * Rules Management
+   * Card management
+     * Random generation using random.org or similar 
+ * Betting Management
+   * Play money wallet per user
+ * Stat tracking
+ * Play Logging
+   * All logging in elastic search
+ * Player Controls
+ * Bots from https://github.com/mdp/JsPoker/tree/master/players
 * User Accounts
-* * Stat Saving
-* * Custom avatars stored on S3
-* Redundant Back end
+ * Stat Saving
+ * Custom avatars stored on S3
 * Admin Area
-* * Admin area tracking stats
-* Wish List
-* * Ability to add more games modes 
+ * Admin area tracking stats
 * Development
-* * Unit Tests
+ * Unit Tests
+ * Redundant Back end
+* Wish List
+ * Ability to add more games modes 
 
 
 ## Front End
@@ -44,5 +54,7 @@
 * Texas Holdem
 * Cash Games
 * Tournaments
+
+
 
  
