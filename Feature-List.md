@@ -34,20 +34,20 @@
 ## Front End
 * Web Based front end
 * Player UI
-** Lobby UI
-*** User Selectable tables & card deck (2 & 4 color)
-*** Quick join games
-** Table UI
-*** Card Controls
-*** Betting Controls
-*** Chat Controls
-*** Stat Interface
-** Account UI
-*** Create Account
-*** Update Account
-*** Delete Account
-*** My Stats Review
-*** Wallet Review(Fake cash? Delta of Virtual winnings?)
+ * Lobby UI
+   * User Selectable tables & card deck (2 & 4 color)
+   * Quick join games
+ * Table UI
+   * Card Controls
+   * Betting Controls
+   * Chat Controls
+   * Stat Interface
+ * Account UI
+   * Create Account
+   * Update Account 
+   * Delete Account
+   * My Stats Review
+   * Wallet Review(Fake cash? Delta of Virtual winnings?)
 * Adverts? Affiliate with a real poker site?
 
 ## Games
